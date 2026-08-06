@@ -5,7 +5,8 @@ var n = prompt("Ingresa la longitud de la cadena: ");
 
 const cadenaRandom = (num) => {
         const caracteres =
-        'abcdefghijklmnopqrstuvwxyz0123456789';
+        //agregue más caracteres para que se solucione el error de 2000 cadenas de 2 caracteres
+        'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
        
         let resultado = '';
         
